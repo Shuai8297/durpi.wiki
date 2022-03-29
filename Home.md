@@ -1,3 +1,3 @@
-#Welcome to the Durian wiki!
+# Welcome to the Durian wiki!
 
-##Project Plan
+## Project Plan
