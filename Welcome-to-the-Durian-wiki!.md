@@ -23,7 +23,7 @@ Computation will be performed on Snowy, a high performance computing cluster and
 ### File Organization
 In order to maintain a orderly structure of the project assets, there will be four main directories. Softlinks to the raw data, which is hosted outside of the project directory due to storage capacity constraints, are stored in the read only raw_data directory. Intermediate result files are stored in the int_res directory using compressed file formats such as tar, gz, bam, cram, etc, in order to avoid running out of storage space. Old runs which are unneeded may also be manually be discarded. The error and output logs of the whole pipeline as well as the desired output files are stored separately in the results folder for uncluttered access. Lastly there is the script directory, where the main and auxiliary pipeline scripts are stored.
 ```
-Durian
+durpi
 │   README.md
 │   .git
 │   .gitignore
