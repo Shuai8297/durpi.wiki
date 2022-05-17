@@ -1,27 +1,35 @@
-# Reads quality control
-## What is the structure of a FASTQ file?
-## How is the quality of the data stored in the FASTQ files? How are paired reads identified?
-## How is the quality of your data?
-## What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
+## Reads quality control
+### What is the structure of a FASTQ file?
+A FASTQ file contains sequencing data and the quality of each base. An entry starts with a header denoted with "@", then the sequence data, "+" as a delimiter and finally the quality data.
+### How is the quality of the data stored in the FASTQ files? How are paired reads identified?
+The quality of the data is stored using ascii characters representing a phred score. Paired reads have identical IDs separated by different suffix for forward and reverse reads.
+### How is the quality of your data?
+The technical quality of my data is quite good. It does however drop off the higher the index position rises.
+### What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
+The drop off in accuracy for illumina reads is inherent to the technology. As the bundle of amplified sequences are elongated, failed cycles cause the different strands to become out of phase, weakening the signal.
 
-# Reads preprocessing
-## How many reads have been discarded after trimming?
-## How can this affect your future analyses and results?
-## How is the quality of your data after trimming?
-## What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+## Reads preprocessing
+### How many reads have been discarded after trimming?
 
-# DNA assembly
-## What information can you get from the plots and reports given by the assembler (if you get any)?
-## What intermediate steps generate informative output about the assembly?
-## How many contigs do you expect? How many do you obtain?
-## What is the difference between a 'contig' and a 'unitig'?
-## What is the difference between a 'contig' and a 'scaffold'?
-## What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?
-## Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
-## How different do different assemblers perform for the same data?
-## Can you see any other letter apart from AGTC in your assembly? If so, what are those?
-# Assembly evaluation
-## What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+### How can this affect your future analyses and results?
+Reads which are discarded might might leave behind unpaired mate pairs, which cause issues with programs which can't handle PE and SE reads. Discarding too much data can also cause shortcomings in the coverage of hard to sequence or variable regions. The quality of the remaining reads will however ensure a higher statistical confidence in the results that are in fact inferred.
+### How is the quality of your data after trimming?
+
+### What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+These options for trimmomatic determine the quality that the bases need before keeping the sequence, before the sequence is terminated and the sliding average quality needed to continue to record the sequence.
+## DNA assembly
+### What information can you get from the plots and reports given by the assembler (if you get any)?
+### What intermediate steps generate informative output about the assembly?
+### How many contigs do you expect? How many do you obtain?
+### What is the difference between a 'contig' and a 'unitig'?
+### What is the difference between a 'contig' and a 'scaffold'?
+### What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?
+### Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+### How different do different assemblers perform for the same data?
+### Can you see any other letter apart from AGTC in your assembly? If so, what are those?
+
+## Assembly evaluation
+### What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 ## How does your assembly compare with the reference assembly? What can have caused the differences?
 ## Why do you think your assembly is better/worse than the public one?
 ## Metaquast??
