@@ -10,7 +10,7 @@ The drop off in accuracy for illumina reads is inherent to the technology. As th
 
 ## Reads preprocessing
 ### How many reads have been discarded after trimming?
-
+507 mate pairs were completely discarded and 5 mate pairs were unpaired due to one read being discarded.
 ### How can this affect your future analyses and results?
 Reads which are discarded might might leave behind unpaired mate pairs, which cause issues with programs which can't handle PE and SE reads. Discarding too much data can also cause shortcomings in the coverage of hard to sequence or variable regions. The quality of the remaining reads will however ensure a higher statistical confidence in the results that are in fact inferred.
 ### How is the quality of your data after trimming?
@@ -19,8 +19,11 @@ Reads which are discarded might might leave behind unpaired mate pairs, which ca
 These options for trimmomatic determine the quality that the bases need before keeping the sequence, before the sequence is terminated and the sliding average quality needed to continue to record the sequence.
 ## DNA assembly
 ### What information can you get from the plots and reports given by the assembler (if you get any)?
+Metrics such as N50 can be used to quantify how continuous the assembly turned out.
 ### What intermediate steps generate informative output about the assembly?
+
 ### How many contigs do you expect? How many do you obtain?
+
 ### What is the difference between a 'contig' and a 'unitig'?
 ### What is the difference between a 'contig' and a 'scaffold'?
 ### What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?
