@@ -4,6 +4,7 @@ The project aims to develop the framework needed to publish the genome of the Du
 In this project, we aim to implement a pipeline in python which will process both genomic and transcriptomic data. The pipeline will sample, trim and filter the quality of PacBio and Illumina reads. It will perform hybrid long- and short-read de novo assembly and evaluate its quality. It will also perform structural and functional gene annotation. While the pipeline will be implemented to handle whole genome sequence data, only a subset of the *Durio zibethinus* genome will be used to validate the project. Furthermore, the pipeline will also analyze differential gene expression using cDNA Illumina reads. This will be considered the minimum viable product and will be completed by the 18th of May. If time allows, the pipeline will be expanded to handle the assembly of transcriptomic data and possibly further analytic comparisons of the transcriptomes.
 # Sequence Data
 ## Genomic Data
+
 The project will use FASTQ reads corresponding to three previously assembled scaffolds originating from two sequencing runs:
 - SRR6037732
 
@@ -16,6 +17,8 @@ The project will use FASTQ reads corresponding to three previously assembled sca
 
 # Computation
 Computation will be performed on Snowy, a high performance computing cluster and part of UPPMAX. Project members will connect to a Rackham login node through SSH and open interactive sessions or submit batch jobs through SLURM. All the third-party programs used in the pipeline are installed by UPPMAX administrators and loaded into the working environment using the lmod module system. The majority of these are included in the bioinfo-tools module. The number of cores allocated will reflect the program used and memory allocation may be increased as needed in order to reduce the running time of the analyses.
+## Analyses
+![durpi_pipeline drawio (1)](https://user-images.githubusercontent.com/35156235/169671975-fbe33045-e9f1-4a7e-9d76-0cfc24b4aaa9.png)
 
 # Data Management
 ## File Organization
